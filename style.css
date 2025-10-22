@@ -1,0 +1,127 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.body {
+    background-color: black;
+    height: 100vh;
+}
+
+.ATAS {
+    background-color: #4d4646;
+    width: 100%;
+    height: 10vh;
+}
+
+.UL-NAVBAR {
+display: flex;
+justify-content: center;
+align-items: center;
+text-decoration: none;
+color: rgb(29, 25, 25);
+font-weight: bold;
+}
+
+.a-navbar {
+text-decoration: none;
+color: rgb(27, 4, 11);
+}
+
+
+.LI-NAVBAR {
+list-style-type: none;
+margin: 30px;
+font-size: 30px;
+align-items: center;
+text-decoration: none;
+color: rgb(117, 93, 93);
+
+}
+
+.LI-NAVBAR:hover {
+background-color: rgb(255, 47, 47);
+transition: .2S ease-in-out;
+transition-delay: .1s
+border-radius: 50px;
+border: 2px solid greenyellow;
+}
+    
+
+.a-navbar {
+color: rgba(9, 231, 139, 0.815);
+text-decoration: none;
+}
+
+
+.content {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    align-items: center;
+    text-align: center;
+    height: 80vh;
+}
+
+
+.comtent-kasus a:hover {
+    color: rgb(255, 189, 47);
+    text-decoration: none;
+    transition: .2s ease-in-out;
+    transition-delay: .1s;
+    border-radius: 8px;
+    border: 2px solid greenyellow;
+}
+
+
+.content a {
+    font-size: 17px;
+    text-decoration: none;
+    font-style: bold;
+    font-family: serif;
+    color: black;
+    box-shadow: 5px 5px 5px 0px #000000, inset 4px 4px 15px 0px #000000, 4px 4px 12px 15px rgba(0,0,0,0);
+}
+
+.content p:hover {
+    color: greenyellow;
+    transition: .2s ease-in-out;
+    transition-delay: .1s;
+    border-radius: 8px;
+   
+}
+
+
+.gambar {
+    width: 240px;
+    height: 520px
+    background-color: gray;
+}
+
+.gambar-kasus {
+    width: 300px;
+    height: 88px;
+    background-color: rgb(255, 255, 255);
+}
+
+.gambar-tkp {
+    width: 300px;
+    border-radius: 10px;
+    background-color: gray;
+    flex-direction: column;
+}
+
+.FOOTER {
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+}
+
+.footer-txt {
+    color: aliceblue;
+}
